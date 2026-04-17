@@ -1,2 +1,3 @@
-# uda
-uda verson1
+# My First New Project
+
+This repository contains my first new project.
